@@ -68,6 +68,7 @@
 (function () {
   try {
     var store = window.localStorage;
+    store.setItem('site2', '1');
     if (store.getItem('site1')) store.setItem('site2_after_site1', '1');
   } catch (e) {}
 })();
